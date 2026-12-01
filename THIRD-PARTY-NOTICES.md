@@ -54,6 +54,9 @@ Generative UI в этот репозиторий не входят и здесь
 `page-cro`, `form-cro`, хук `.claude/hooks/secret-scanner.py`, `webapp-testing` (исходно anthropics/skills, Apache 2.0, текст лицензии в
 `.claude/skills/webapp-testing/LICENSE.txt`). В каждый добавлен блок «Поправки Zapys».
 
+Снимок `c7f288da88abab61042c9f583fb232f039dca877` (2026-12-01): `premium-web-design`,
+`scroll-experience`, только `SKILL.md`, без изменений.
+
 ## Vercel Web Interface Guidelines
 
 Источник: https://github.com/vercel-labs/web-interface-guidelines
@@ -77,3 +80,15 @@ Unsplash (images.unsplash.com). Лицензия Unsplash (https://unsplash.com/
 окружении (`environment: TEST`, шлюз `example`): кнопка и лист оплаты Google, деньги не списываются.
 Кнопку рисует сам Google Pay API по его правилам бренда. Товары в демо-магазине записи нарисованы
 векторными формами, без фото и чужих брендов.
+
+## research-sources
+
+Автор: Samuel Zhang. Источник: https://github.com/SamuelZ12/research-sources
+Лицензия: MIT, `.claude/skills/research-sources/LICENSE`
+Снимок: `9fcdedd269461ed6f1405ac27f81bf76a0d72487`. Включены `SKILL.md` и `references/` без изменений.
+
+## Библиотеки на демо-страницах
+
+Подключаются с jsdelivr по закреплённой версии, в репозиторий не копируются.
+- GSAP 3.13.0 с ScrollTrigger и SplitText: https://gsap.com, стандартная лицензия GreenSock без оплаты, разрешает коммерческое использование.
+- Lenis 1.3.4: https://github.com/darkroomengineering/lenis, MIT.

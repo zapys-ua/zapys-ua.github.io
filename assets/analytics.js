@@ -14,12 +14,15 @@
 
   // Мітки сесії: потім у Clarity фільтр «покажи, як ліди дивились демо СТО» або «головна від партнера».
   var q = new URLSearchParams(location.search), path = location.pathname.replace(/index\.html$/, "");
-  var page = /\/demo\/c\/?$/.test(path) ? "concept" : /\/demo\/[a-z]+\/?$/.test(path) ? "demo" : /\/demo\/?$/.test(path) ? "demo-list"
+  // Дизайн демо: зі шляху концепції (/demo/barbershop/stal/) або з ?ds= (запис і головна після «Хочу такий»).
+  var dm = path.match(/\/demo\/barbershop\/([a-z]+)\/?$/), design = dm ? dm[1] : /\/demo\/barber\/?$/.test(path) ? "ritual" : q.get("ds");
+  var page = /\/demo\/c\/?$/.test(path) ? "concept" : /\/demo\/[a-z]+\/?$/.test(path) || dm ? "demo" : /\/demo\/?$/.test(path) ? "demo-list"
     : /\/book\/?$/.test(path) ? "book" : /\/gift\/?$/.test(path) ? "gift" : /\/partners\/?$/.test(path) ? "partners"
     : /\/(oferta|privacy)\/?$/.test(path) ? "legal" : "home";
   function tag(k, v) { if (v) window.clarity("set", k, String(v).slice(0, 40)); }
   tag("page", page);
-  tag("niche", q.get("n") || q.get("v") || (path.match(/\/demo\/([a-z]+)\/?$/) || [])[1]);
+  tag("niche", q.get("n") || q.get("v") || (dm ? "barber" : (path.match(/\/demo\/([a-z]+)\/?$/) || [])[1]));
+  tag("design", design && /^[a-z]{2,12}$/.test(design) ? design : "");
   tag("concept", q.get("a"));
   tag("business", q.get("b"));
   tag("lead", q.get("l"));

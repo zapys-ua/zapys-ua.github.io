@@ -48,11 +48,53 @@ PROBE = r"""(CTA_SEL) => {
     // Длинное тире всегда, среднее с пробелами (тире в предложении). Диапазон 10:00–20:00 допустим.
     dashes: (body.match(/[^\n]{0,30}(—|\s–\s)[^\n]{0,30}/g) || []).slice(0, 5),
     overflow: document.documentElement.scrollWidth - innerWidth,
+    // Цвета для проверки «палитра Claude»: фон страницы и секций, заливка кнопок (цвет или первый цвет градиента).
+    colors: { bg: [document.body, ...secs].map(e => getComputedStyle(e).backgroundColor),
+      cta: ctas.slice(0, 8).map(e => { const s = getComputedStyle(e); const g = (s.backgroundImage.match(/rgba?\([^)]+\)/) || [])[0]; return g || s.backgroundColor; }) },
     subLines: [...document.querySelectorAll('h1 + p, h2 + p')].filter(vis).map(p => [txt(p).slice(0, 40), lines(p)]).filter(x => x[1] > 3)
   };
 }"""
 
 HANG = re.compile(r"(?:^|\s)(в|у|з|із|зі|до|за|на|по|від|о|об|і|й|та|а|не|що|як|для|без|під|над) (?=\S)", re.I)
+
+
+def hsl(css):
+    """'rgb(245, 240, 230)' → (оттенок 0–360, насыщенность 0–1, светлота 0–1) или None для прозрачного."""
+    v = [float(x) for x in re.findall(r"[\d.]+", css or "")]
+    if len(v) < 3 or (len(v) > 3 and v[3] < .5):
+        return None
+    r, g, b = (x / 255 for x in v[:3])
+    mx, mn = max(r, g, b), min(r, g, b)
+    l = (mx + mn) / 2
+    if mx == mn:
+        return 0.0, 0.0, l
+    d = mx - mn
+    s = d / (1 - abs(2 * l - 1))
+    h = (60 * ((g - b) / d % 6) if mx == r else 60 * ((b - r) / d + 2) if mx == g else 60 * ((r - g) / d + 4))
+    return h, s, l
+
+
+# Палитра Claude/Anthropic: тёплая кремовая бумага + терракота или коралл. У Олега 01.12 это и было
+# «похоже на нейрослоп»: так выглядит дефолтный вкус модели, а не решение бренда.
+def cream(c):
+    return c and 25 <= c[0] <= 55 and .12 <= c[1] <= .75 and .86 <= c[2] <= .975
+
+
+def orange(c):
+    return c and 6 <= c[0] <= 34 and c[1] >= .4 and .28 <= c[2] <= .72  # чистий червоний (жердина барбера) не помаранчевий
+
+
+def palette(colors, add):
+    bg = [hsl(x) for x in colors["bg"]]
+    cta = [hsl(x) for x in colors["cta"]]
+    creams = sum(1 for c in bg if cream(c))
+    oranges = [c for c in cta if orange(c)]
+    if creams and oranges:
+        add("FAIL", "не палитра Claude (крем + терракота/коралл)", f"кремовых фонов {creams}, оранжевых кнопок {len(oranges)}")
+    elif oranges:
+        add("WARN", "оранжевый акцент", "оранжевый без крема допустим, если это решение бренда клиента, а не дефолт")
+    else:
+        add("OK", "не палитра Claude")
 
 
 def check(page, url, shots):
@@ -79,6 +121,7 @@ def check(page, url, shots):
     add("FAIL" if m["overflow"] > 1 else "OK", "без горизонтального скролла на 375", f'{m["overflow"]} px')
     for t, n in m["subLines"]:
         add("WARN", "подзаголовок до 3 строк на 375", f"{n} стр.: {t}")
+    palette(m["colors"], add)
 
     page.set_viewport_size({"width": 360, "height": 780})
     page.wait_for_timeout(300)
