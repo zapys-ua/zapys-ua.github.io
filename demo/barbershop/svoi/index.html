@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Свої · сімейний барбершоп у&nbsp;Дніпрі</title>
+<meta name="description" content="«Свої» — сімейний барбершоп на Лівому березі Дніпра. Стрижемо батьків і дітей, пам'ятаємо, як ви стрижетесь. Запис як у месенджері.">
+<meta property="og:title" content="Свої · сімейний барбершоп (демо Avenue)">
+<meta property="og:description" content="Стрижемо батьків і дітей. Запис як у месенджері.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1200&h=630&q=70">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#E4ECE6">
+<link rel="icon" href="../../../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap">
+<style>
+:root{--bg:#E4ECE6;--ink:#14201B;--g2:#5B6B63;--tom:#F4B400;--grn:#1E4033;--card:#FFFFFF;--ln:#14201B17;--d:"Geologica",system-ui,sans-serif;--h:"Caveat",cursive;--g:clamp(16px,3.4vw,48px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--d);overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--tom);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;background:var(--tom);color:var(--ink);font:600 16px/1 var(--d);border-radius:16px;transition:transform .2s,background .2s}
+.btn:hover{background:#FFC72C;transform:translateY(-2px)}
+.btn-g{background:var(--grn);color:#E4ECE6}.btn-g:hover{background:#163126}
+.top{position:fixed;inset:0 0 auto;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:14px var(--g)}
+.logo{font:800 24px/1 var(--d);letter-spacing:-.03em;display:flex;align-items:center;gap:8px}
+.logo i{width:30px;height:30px;border-radius:50%;background:var(--tom);display:grid;place-items:center;color:var(--ink);font:700 18px/1 var(--h);font-style:normal}
+.top .btn{min-height:44px;padding:0 18px;font-size:14px}
+/* Дві колонки: розділи ліворуч, телефон праворуч */
+.wrap{display:grid;grid-template-columns:1fr minmax(360px,430px);gap:clamp(30px,5vw,90px);padding:0 var(--g);max-width:1500px;margin:0 auto}
+.ch{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:100px 0 60px}
+.ch .k{font:700 clamp(26px,2.4vw,34px)/1 var(--h);color:var(--grn);transform:rotate(-3deg);display:inline-block;margin-bottom:14px}
+.ch h1{font:800 clamp(110px,15vw,250px)/.82 var(--d);letter-spacing:-.06em}
+.ch h1 span{color:var(--tom);-webkit-text-stroke:.03em var(--ink);paint-order:stroke fill}
+.hrow{display:flex;align-items:center;gap:clamp(12px,2vw,28px)}
+.pol{position:relative;width:clamp(110px,12vw,190px);aspect-ratio:1;flex:none}
+.pol figure{position:absolute;width:70%;aspect-ratio:4/5;background:#fff;padding:6px 6px 22px;box-shadow:0 14px 30px -14px rgba(35,28,21,.6);border-radius:3px}
+.pol figure:first-child{left:0;top:6%;rotate:-8deg}.pol figure:last-child{right:0;top:0;rotate:7deg}
+@media (max-width:520px){.ch h1{font-size:84px}.pol{width:100px}}
+.ch h2{font:800 clamp(46px,6vw,100px)/.9 var(--d);letter-spacing:-.05em}
+.ch h2 em{font-style:normal;background:linear-gradient(transparent 60%,var(--tom) 60%,var(--tom) 94%,transparent 94%)}
+.ch p{font-size:clamp(17px,1.4vw,20px);max-width:36ch;margin-top:20px;color:#4A3F33}
+.ch .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;align-items:center}
+.stats{display:flex;gap:clamp(20px,4vw,56px);margin-top:34px;flex-wrap:wrap}
+.stats b{font:800 clamp(44px,5vw,76px)/1 var(--d);letter-spacing:-.05em;display:block}
+.stats span{color:var(--g2);font-size:15px}
+.ph2{display:grid;grid-template-columns:1.2fr 1fr;gap:12px;margin-top:30px;max-width:620px}
+.ph2 figure{aspect-ratio:4/5;border-radius:22px;overflow:hidden}
+.ph2 figure:nth-child(2){margin-top:40px;rotate:3deg}
+.note{font:700 26px/1.1 var(--h);color:var(--grn);margin-top:18px;transform:rotate(-2deg)}
+/* Телефон */
+.phone-col{position:relative}
+.phone{position:sticky;top:max(80px,calc(50svh - 380px));height:min(760px,calc(100svh - 110px));background:#CBD8CF;border-radius:44px;padding:10px;box-shadow:0 40px 80px -40px rgba(35,28,21,.55),inset 0 0 0 1px #00000012}
+.scr{position:relative;height:100%;border-radius:36px;overflow:hidden;background:#DCE7DF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cg fill='none' stroke='%23231C15' stroke-opacity='.06' stroke-width='1.5'%3E%3Cpath d='M10 20c6-6 14-6 20 0M50 60l8-8M58 60l-8-8M60 14a4 4 0 1 0 0 .1'/%3E%3C/g%3E%3C/svg%3E");display:flex;flex-direction:column}
+.chd{display:flex;align-items:center;gap:12px;padding:16px 18px;background:#FFFFFFe6;backdrop-filter:blur(10px);border-bottom:1px solid var(--ln);z-index:2}
+.chd .av{width:42px;height:42px;border-radius:50%;background:var(--tom);color:var(--ink);display:grid;place-items:center;font:700 22px/1 var(--h)}
+.chd b{display:block;font-weight:700}.chd small{color:#2E8B57;font-size:13px}
+.feed{flex:1;overflow:hidden;position:relative}
+.msgs{display:flex;flex-direction:column;gap:8px;padding:16px 14px 20px;position:absolute;left:0;right:0;bottom:0}
+.msg{max-width:84%;padding:10px 14px 8px;border-radius:18px;background:var(--card);box-shadow:0 1px 1px #00000014;font-size:15px;line-height:1.4;position:relative;align-self:flex-start;border-bottom-left-radius:6px}
+.msg.me{align-self:flex-end;background:var(--grn);color:#E4ECE6;border-radius:18px 18px 6px 18px}
+.msg time{display:block;text-align:right;font-size:11px;opacity:.55;margin-top:2px}
+.msg.pic{padding:4px;overflow:hidden}.msg.pic figure{aspect-ratio:4/3;border-radius:14px;overflow:hidden;width:250px;max-width:100%}.msg.pic p{padding:8px 10px 4px}
+.kb{display:grid;gap:6px;margin-top:8px}
+.kb button{background:#EAF1EC;border-radius:12px;padding:10px 12px;font:600 14px/1.25 var(--d);text-align:left;display:flex;justify-content:space-between;gap:10px;transition:background .2s}
+.kb button:hover{background:#D9E6DD}
+.kb button span{color:var(--grn);white-space:nowrap}
+.loc{width:240px;max-width:100%}.loc .map{height:110px;border-radius:12px;background:#DCE6D5 linear-gradient(115deg,transparent 46%,#fff 46%,#fff 50%,transparent 50%),linear-gradient(25deg,transparent 60%,#fff 60%,#fff 63%,transparent 63%);position:relative;margin-bottom:8px}
+.loc .map:after{content:"";position:absolute;left:52%;top:38%;width:18px;height:18px;border-radius:50% 50% 50% 0;background:var(--grn);rotate:-45deg}
+.typing{align-self:flex-start;background:var(--card);border-radius:18px;padding:12px 14px;display:none;gap:4px}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--g2);animation:ty 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes ty{50%{transform:translateY(-4px);opacity:.4}}
+.bar{display:flex;gap:8px;padding:10px 12px 14px;background:#FFFFFFe6;border-top:1px solid var(--ln)}
+.bar button{flex:1;min-height:46px;border-radius:14px;background:var(--tom);color:var(--ink);font-weight:600}
+/* Анімований режим: повідомлення з'являються за прокруткою */
+.fx .msg{opacity:0;transform:translateY(16px) scale(.96);transform-origin:bottom left;transition:opacity .35s,transform .45s cubic-bezier(.2,.9,.3,1.2)}
+.fx .msg.me{transform-origin:bottom right}
+.fx .msg.on{opacity:1;transform:none}
+.fx .msg:not(.on){position:absolute;visibility:hidden}
+/* Телефон і вузькі екрани: просто чат на всю ширину */
+@media (max-width:900px){
+ .wrap{grid-template-columns:1fr}
+ .ch{min-height:auto;padding:110px 0 30px}
+ .ch.ch2,.ch.ch3{padding-top:40px}
+ .phone-col{order:2}
+ .phone{position:relative;top:0;height:auto;border-radius:30px;padding:6px}
+ .scr{border-radius:26px}.feed{overflow:visible}.msgs{position:static}
+ .fx .msg:not(.on){position:static;visibility:hidden}
+ .chd{position:sticky;top:70px}
+ .top{background:linear-gradient(var(--bg) 75%,#E4ECE600)}
+}
+.fin{padding:clamp(90px,14vh,160px) var(--g) 40px;text-align:center;max-width:1100px;margin:0 auto}
+.fin h2{font:800 clamp(56px,9vw,150px)/.88 var(--d);letter-spacing:-.06em}
+.fin h2 span{background:linear-gradient(transparent 60%,var(--tom) 60%,var(--tom) 94%,transparent 94%)}
+.fin .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--g);text-align:left;margin-top:70px;border-top:1.5px solid var(--ink);padding-top:22px}
+.info b{font:700 22px/1 var(--h);color:var(--grn)}.info p{margin-top:6px}
+@media (max-width:760px){.info{grid-template-columns:1fr}}
+footer{padding:24px var(--g) 110px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--g2);font-size:13px;max-width:1500px;margin:0 auto}
+footer a{text-decoration:underline}
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:25;transform:translateY(140%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.dock.on{transform:none}.dock .btn{width:100%;box-shadow:0 14px 30px -12px rgba(35,28,21,.6)}
+@media (min-width:761px){.dock{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><a class="logo" href="#"><i>с</i>Свої</a><button class="btn" data-book="" data-title="Запис у «Свої»">Записатися</button></header>
+<main>
+<div class="wrap">
+  <div class="chs">
+    <section class="ch" aria-label="Головне">
+      <span class="k">барбершоп на Лівому березі</span>
+      <div class="hrow"><h1>Свої<span>.</span></h1><div class="pol" aria-hidden="true"><figure><img src="https://images.unsplash.com/photo-1567894340315-735d7c361db0?auto=format&fit=crop&w=320&h=380&q=70" alt=""></figure><figure><img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=320&h=380&q=70" alt=""></figure></div></div>
+      <p>Стрижемо тут одинадцять років. Половина клієнтів ходить ще зі школи, а тепер приводить синів.</p>
+      <div class="row"><button class="btn" data-book="" data-title="Запис у «Свої»">Записатися</button><span data-free="b_cut" data-pre="Найближче: " style="color:var(--g2)">Запис онлайн 24/7</span></div>
+    </section>
+    <section class="ch ch2" aria-label="Про нас">
+      <span class="k">знаємо на ім'я</span>
+      <h2>Пам'ятаємо, як <em>ви</em> стрижетесь</h2>
+      <p>Майстер бачить у записі вашу минулу стрижку і довжину насадки. Не треба щоразу пояснювати з нуля.</p>
+      <div class="stats"><div><b class="cn" data-v="11">11</b><span>років на районі</span></div><div><b class="cn" data-v="4800">4800</b><span>клієнтів у базі</span></div><div><b class="cn" data-v="62">62%</b><span>приходять удвох</span></div></div>
+    </section>
+    <section class="ch ch3" aria-label="Для всієї родини">
+      <span class="k">для всієї родини</span>
+      <h2>Тато в одному кріслі, <em>малий</em> поруч</h2>
+      <p>«Батько і син» за 800 ₴: два майстри одночасно, одна година. Для дітей мультики і льодяник, для дорослих кава з турки.</p>
+      <div class="ph2"><figure><img loading="lazy" src="https://images.unsplash.com/photo-1567894340315-735d7c361db0?auto=format&fit=crop&w=700&q=70" alt="Майстер стриже хлопця"></figure><figure><img loading="lazy" src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=600&q=70" alt="Зал барбершопу з цегляними стінами і лампами"></figure></div>
+      <p class="note">кава безкоштовна, навіть якщо ви просто чекаєте ↗</p>
+    </section>
+    <section class="ch ch4" aria-label="Запис">
+      <span class="k">запис як у месенджері</span>
+      <h2>Три дотики, і&nbsp;<em>місце</em> ваше</h2>
+      <p>Обираєте майстра, бачите вільний час, підтверджуєте. Нагадаємо в Telegram за день і за дві години.</p>
+      <div class="row"><button class="btn" data-book="" data-title="Запис у «Свої»">Спробувати запис</button><a class="btn btn-g" href="https://t.me/zapysua_demo_bot?start=barber" target="_blank" rel="noopener">Бот у&nbsp;Telegram</a></div>
+    </section>
+  </div>
+  <div class="phone-col">
+    <div class="phone" aria-label="Переписка з барбершопом «Свої»">
+      <div class="scr">
+        <div class="chd"><span class="av">с</span><div><b>Свої · барбершоп</b><small>онлайн</small></div></div>
+        <div class="feed"><div class="msgs" id="msgs">
+          <div class="msg">Привіт! Це «Свої», барбершоп на Лівому березі 👋<time>10:02</time></div>
+          <div class="msg">Ми тут 11 років. Половина клієнтів ходить ще зі школи.<time>10:02</time></div>
+          <div class="msg me">А малого стрижете? Йому 6<time>10:03</time></div>
+          <div class="msg">Звісно. Дитяча стрижка 350 ₴, мультики на планшеті і льодяник після 🍭<time>10:03</time></div>
+          <div class="msg">Можна разом з татом: «Батько і син», два крісла поруч, 800 ₴ за обох.<time>10:03</time></div>
+          <div class="msg pic"><figure><img loading="lazy" src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=600&q=70" alt="Зал барбершопу «Свої»"></figure><p>Наш зал. Кава з турки безкоштовно ☕</p><time style="padding:0 10px 4px">10:04</time></div>
+          <div class="msg me">А скільки звичайна стрижка?<time>10:05</time></div>
+          <div class="msg">Ось усе одним списком. Натисніть, і запишу:<div class="kb" id="kbp"></div><time>10:05</time></div>
+          <div class="msg me">До кого краще?<time>10:06</time></div>
+          <div class="msg">Андрій робить фейди, Максим стриже ножицями і дітей. Ось їхній найближчий час:<div class="kb">
+            <button data-book="b_cut" data-m="b_andr" data-title="Запис до Андрія">Андрій<span data-free="b_cut" data-m="b_andr">обрати час</span></button>
+            <button data-book="b_cut" data-m="b_max" data-title="Запис до Максима">Максим<span data-free="b_cut" data-m="b_max">обрати час</span></button>
+          </div><time>10:06</time></div>
+          <div class="msg"><div class="loc"><div class="map" aria-hidden="true"></div><b>вул. Гагаріна, 21</b><br><span style="color:var(--g2);font-size:13px">Вхід з торця, зелені двері</span></div><time>10:06</time></div>
+          <div class="msg">Нагадаємо за день і за дві години. Чекаємо 🙂<time>10:07</time></div>
+          <div class="typing" id="typing" aria-hidden="true"><i></i><i></i><i></i></div>
+        </div></div>
+        <div class="bar"><button data-book="" data-title="Запис у «Свої»">Записатися</button></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="fin" aria-label="Адреса і запис">
+  <h2>Приходьте. Тут <span>свої</span>.</h2>
+  <div class="row"><button class="btn" data-book="" data-title="Запис у «Свої»">Обрати час</button><a class="btn btn-g" href="https://t.me/zapysua_demo_bot?start=barber" target="_blank" rel="noopener">Бот у&nbsp;Telegram</a></div>
+  <div class="info">
+    <div><b>де</b><p>Дніпро, вул. Гагаріна, 21.<br>Вхід з торця, зелені двері.</p></div>
+    <div><b>коли</b><p>Щодня 9:00–20:00.<br>У неділю до 18:00.</p></div>
+    <div><b>як доїхати</b><p><a style="text-decoration:underline" href="https://www.google.com/maps/search/?api=1&query=%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%2C%20%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D1%96%D0%BD%D0%B0%2021" target="_blank" rel="noopener">Маршрут у Google Maps</a><br>Паркування біля входу.</p></div>
+  </div>
+</section>
+</main>
+<footer><span>© Свої. Демо-бізнес: назва, адреса і&nbsp;фото для прикладу. Фото: Unsplash.</span><span>Сайт і&nbsp;онлайн-запис: <a href="../../../?s=barber" translate="no">Avenue</a></span></footer>
+<div class="dock" id="dock"><button class="btn" data-book="" data-title="Запис у «Свої»">Записатися</button></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script src="../fx.js"></script>
+<script src="../../../assets/analytics.js" defer></script>
+<script src="../../demo.js"></script>
+<script>
+var PR = [["b_cut", "Чоловіча стрижка", 450], ["b_combo", "Стрижка і борода", 700], ["b_beard", "Борода", 300], ["b_kids", "Дитяча", 350], ["b_dad", "Батько і син", 800]];
+document.getElementById("kbp").innerHTML = PR.map(function (p) { return '<button data-book="' + p[0] + '" data-name="' + AV.esc(p[1]) + '">' + p[1] + '<span>' + p[2] + ' ₴</span></button>'; }).join("");
+AV.init({ v: "barber", name: "Свої", root: "../../../", bn: 1, ds: "svoi", acc: "1E4033", font: "Geologica" });
+var dock = document.getElementById("dock");
+addEventListener("scroll", function () { dock.classList.toggle("on", scrollY > innerHeight * .7); }, { passive: true });
+
+if (FX.ok) {
+  var msgs = [].slice.call(document.querySelectorAll(".msg")), typing = document.getElementById("typing"), shown = 0, tmr;
+  // Показати перші n повідомлень. Перед відповіддю барбершопу коротко «друкує».
+  function upto(n) {
+    if (n === shown) return;
+    clearTimeout(tmr);
+    if (n < shown) { msgs.forEach(function (m, i) { m.classList.toggle("on", i < n); }); shown = n; return; }
+    var next = msgs[shown];
+    if (!next.classList.contains("me") && n - shown === 1) {
+      typing.style.display = "flex";
+      tmr = setTimeout(function () { typing.style.display = "none"; next.classList.add("on"); shown++; }, 420);
+    } else { msgs.forEach(function (m, i) { m.classList.toggle("on", i < n); }); typing.style.display = "none"; shown = n; }
+  }
+  var desk = matchMedia("(min-width: 901px)");
+  if (desk.matches) {
+    upto(4);
+    // Переписка йде в такт розділам ліворуч: від першого до останнього.
+    ScrollTrigger.create({ trigger: ".chs", start: "top top", end: "bottom bottom", onUpdate: function (st) { upto(Math.max(4, Math.min(msgs.length, 4 + Math.floor(st.progress * (msgs.length - 3))))); } });
+  } else {
+    // На телефоні чат іде потоком: повідомлення з'являється, коли доходить до екрана.
+    msgs.forEach(function (m) { ScrollTrigger.create({ trigger: m, start: "top 92%", once: true, onEnter: function () { m.classList.add("on"); } }); });
+    // Невидимі повідомлення займають місце, тому тригери рахуються правильно.
+  }
+  FX.fonts(function () {
+    var s = new SplitText(".ch h1", { type: "chars", mask: "chars" });
+    gsap.from(s.chars, { yPercent: 100, duration: 1.2, ease: "expo.out", stagger: .07 });
+    gsap.from(".ch:first-child .k, .ch:first-child p, .ch:first-child .row", { opacity: 0, y: 20, duration: .8, stagger: .1, delay: .4 });
+    gsap.from(".pol figure", { y: 60, rotate: 0, opacity: 0, duration: 1, ease: "back.out(1.6)", stagger: .12, delay: .5 });
+    gsap.from(".phone", { y: 80, opacity: 0, duration: 1.2, ease: "expo.out", delay: .3 });
+    gsap.utils.toArray(".ch h2, .fin h2").forEach(function (h) { var sp = new SplitText(h, { type: "lines", mask: "lines" }); gsap.from(sp.lines, { yPercent: 105, duration: 1, ease: "expo.out", stagger: .08, scrollTrigger: { trigger: h, start: "top 85%" } }); });
+  });
+  gsap.utils.toArray(".cn").forEach(function (n) {
+    var v = +n.dataset.v, pc = /%/.test(n.textContent), o = { v: 0 };
+    gsap.to(o, { v: v, duration: 1.6, ease: "power2.out", scrollTrigger: { trigger: n, start: "top 85%" }, onUpdate: function () { n.textContent = Math.round(o.v).toLocaleString("uk-UA") + (pc ? "%" : ""); } });
+  });
+  gsap.from(".ph2 figure", { y: 80, rotate: 0, opacity: 0, duration: 1.1, ease: "expo.out", stagger: .12, scrollTrigger: { trigger: ".ph2", start: "top 85%" } });
+}
+</script>
+</body>
+</html>

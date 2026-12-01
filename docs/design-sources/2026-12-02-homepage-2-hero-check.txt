@@ -1,0 +1,12 @@
+
+== http://localhost:8765/docs/design-sources/homepage-2-hero.html?theme=light
+  блоки: ●Сайт приймає записи. Пул
+  WARN  цифра в H1  нет цифры; если её можно честно дать, она нужна
+  WARN  около 12 блоков  1 секций
+  итог: 0 FAIL, 2 WARN
+
+== http://localhost:8765/docs/design-sources/homepage-2-hero.html?theme=dark
+  блоки: ●Сайт приймає записи. Пул
+  WARN  цифра в H1  нет цифры; если её можно честно дать, она нужна
+  WARN  около 12 блоков  1 секций
+  итог: 0 FAIL, 2 WARN
