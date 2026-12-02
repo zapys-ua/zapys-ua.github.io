@@ -22,6 +22,8 @@
   --mute: var(--av-mute);
   --acc: var(--av-terra);
   --acct: #FFFFFF;
+  --acc-ink: var(--acc);   /* акцент як колір тексту; для світлих акцентів (жовтий) задається окремо */
+  --acc-hi: #E8835A;      /* акцент на темному тлі */
   --line: rgba(23, 20, 15, .12);
   --ok: var(--av-ok);
   --warn: var(--av-warn);

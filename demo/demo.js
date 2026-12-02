@@ -53,7 +53,7 @@
       var b = e.target.closest("[data-book]"); if (!b) return;
       e.preventDefault();
       var svc = b.dataset.book, m = b.dataset.m;
-      var src = "../../book/?v=" + cfg.v + "&embed=1" + (svc ? "&svc=" + encodeURIComponent(svc) : "") + (m ? "&m=" + encodeURIComponent(m) : "") + (cfg.acc ? "&acc=" + cfg.acc + "&font=" + encodeURIComponent(cfg.font || "") + (cfg.bg ? "&bg=" + cfg.bg : "") : "");
+      var src = (cfg.root || "../../") + "book/?v=" + cfg.v + "&embed=1" + (svc ? "&svc=" + encodeURIComponent(svc) : "") + (m ? "&m=" + encodeURIComponent(m) : "") + (cfg.acc ? "&acc=" + cfg.acc + "&font=" + encodeURIComponent(cfg.font || "") + (cfg.bg ? "&bg=" + cfg.bg : "") : "") + (cfg.bn ? "&bn=" + encodeURIComponent(cfg.name) : "") + (cfg.ds ? "&ds=" + cfg.ds : "");
       if (!d.showModal) { location.href = src.replace("&embed=1", ""); return; }
       fr.src = src;
       t.textContent = b.dataset.title || (svc && b.dataset.name) || "Запис · " + cfg.name;
@@ -84,7 +84,7 @@
     try { if (sessionStorage.getItem("av-credit") === "0") return; } catch (e) {}
     var a = document.createElement("div");
     a.className = "av-credit";
-    a.innerHTML = '<a href="../../?s=' + cfg.v + '#sites"><b translate="no">Avenue</b><span>Демо-сайт. Хочу такий</span></a><button type="button" aria-label="Сховати">×</button>';
+    a.innerHTML = '<a href="' + (cfg.root || "../../") + '?s=' + cfg.v + (cfg.ds ? '&ds=' + cfg.ds : '') + '#sites"><b translate="no">Avenue</b><span>Демо-сайт. Хочу такий</span></a><button type="button" aria-label="Сховати">×</button>';
     a.querySelector("button").addEventListener("click", function () { a.remove(); try { sessionStorage.setItem("av-credit", "0"); } catch (e) {} });
     document.body.appendChild(a);
   }

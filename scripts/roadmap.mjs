@@ -102,3 +102,14 @@ if (backlog.length) {
   console.log(`\nБэклог: ${backlog.length} идей, лучшие по ICE:`);
   for (const b of backlog.slice(0, 3)) console.log(`  ${b.id}  ${b.score}  ${b.text}`);
 }
+
+// Очередь сессий (docs/sessions/README.md): какая тяжёлая задача следующая и что её держит.
+try {
+  const rows = readFileSync(join(root, "docs", "sessions", "README.md"), "utf8").split(/\r?\n/)
+    .map((l) => l.match(/^\| (\d+) \| ([^|]+) \| [^|]* \| ([^|]+) \|/)).filter(Boolean);
+  const open = rows.filter((r) => !/^готово/.test(r[3].trim()));
+  if (open.length) {
+    console.log("\nОчередь сессий (одна тяжёлая задача = одна сессия):");
+    for (const r of open.slice(0, 4)) console.log(`  ${r[1]}  [${r[3].trim()}]  ${r[2].trim()}`);
+  }
+} catch {}
