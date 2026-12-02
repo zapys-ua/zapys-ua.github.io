@@ -565,6 +565,8 @@ function load() {
     // Демо-сайт передає свій колір і шрифт, щоб запис виглядав частиною сайту.
     if (c.demo && /^[0-9a-fA-F]{6}$/.test(q.get('acc') || '')) b = { color: '#' + q.get('acc'), ink: '#FFFFFF', font: q.get('font') || (b && b.font), bg: /^[0-9a-fA-F]{6}$/.test(q.get('bg') || '') ? '#' + q.get('bg') : (b && b.bg) };
     brand(b);
+    // Концепції одного демо-бізнесу мають різні назви: сайт передає свою, щоб квиток візиту не казав чужу.
+    if (c.demo && q.get('bn')) c.title = 'Барбершоп «' + q.get('bn').slice(0, 40) + '»';
     if (c.me) { S.name = S.name || c.me.name; S.phone = S.phone || c.me.phone; }
     document.title = 'Онлайн-запис · ' + c.title;
     var deep = DEEP && !S.svc ? c.services.filter(function (s) { return s.id === DEEP; })[0] : null;

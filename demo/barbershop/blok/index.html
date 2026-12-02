@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Блок 9 · барбершоп у&nbsp;Дніпрі</title>
+<meta name="description" content="Барбершоп «Блок 9» у Дніпрі: фейди, кропи, тейпери. Покажіть, де почати фейд, і запишіться онлайн за хвилину.">
+<meta property="og:title" content="Блок 9 · барбершоп (демо Avenue)">
+<meta property="og:description" content="Фейди, кропи, тейпери. Запис онлайн 24/7.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1593702275687-f8b402bf1fb5?auto=format&fit=crop&w=1200&h=630&q=70">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#E5E6E2">
+<link rel="icon" href="../../../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Onest:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+:root{--bg:#E5E6E2;--ink:#0F1010;--o:#C6F135;--g2:#6C6F6A;--line:#11111022;--d:"Dela Gothic One",Impact,sans-serif;--t:"Onest",system-ui,sans-serif;--m:"JetBrains Mono",ui-monospace,monospace;--g:clamp(14px,3.4vw,40px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--t);overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--o);outline-offset:3px}
+.m{font:700 11px/1.2 var(--m);letter-spacing:.1em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:58px;padding:0 26px;background:var(--ink);color:var(--bg);font:700 15px/1 var(--t);text-transform:uppercase;letter-spacing:.04em;border-radius:0;transition:background .2s,color .2s}
+.btn:hover{background:var(--o);color:var(--ink)}
+.btn-o{background:var(--o);color:var(--ink)}.btn-o:hover{background:var(--ink);color:var(--bg)}
+/* Бігуча стрічка зверху */
+.tick{position:sticky;top:0;z-index:30;background:var(--ink);color:var(--bg);overflow:hidden;white-space:nowrap;height:38px;display:flex;align-items:center}
+.tick-i{display:flex;gap:28px;padding-right:28px;animation:tk 26s linear infinite;flex:none}
+.tick-i span{font:700 12px/1 var(--m);letter-spacing:.12em;text-transform:uppercase}
+.tick-i b{color:var(--o)}
+@keyframes tk{to{transform:translateX(-100%)}}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:16px var(--g);gap:12px}
+.logo{font:400 22px/1 var(--d);letter-spacing:-.02em}.logo span{color:var(--ink);background:var(--o);padding:0 .12em;margin-left:.08em}
+.bar nav{display:flex;gap:22px}.bar nav a{font:700 11px/1 var(--m);letter-spacing:.1em;text-transform:uppercase}
+.bar nav a:hover{color:var(--o)}
+@media (max-width:760px){.bar nav{display:none}}
+/* Перший екран-колаж */
+.hero{position:relative;overflow:clip;padding:4vh var(--g) 0;min-height:calc(100svh - 38px - 56px)}
+.big{font:400 clamp(92px,23.5vw,400px)/.8 var(--d);letter-spacing:-.045em;text-transform:uppercase;position:relative;z-index:2;mix-blend-mode:multiply}
+.hb{font-size:clamp(70px,19vw,330px);white-space:nowrap;margin-top:6vh}
+.big .nine{color:var(--o);-webkit-text-stroke:.035em var(--ink);paint-order:stroke fill;mix-blend-mode:normal}
+.stk{position:absolute;z-index:3;border:6px solid #fff;box-shadow:0 18px 40px -18px rgba(0,0,0,.5);background:#ddd;touch-action:none;user-select:none}
+.stk img{pointer-events:none}.stk{cursor:grab}.stk:active{cursor:grabbing}
+.s1{width:clamp(150px,22vw,330px);aspect-ratio:4/5;left:44%;top:9%;rotate:-6deg}
+.s2{width:clamp(120px,15vw,230px);aspect-ratio:1;left:31%;top:58%;rotate:7deg}
+.s3{width:clamp(130px,18vw,280px);aspect-ratio:3/4;right:6%;top:44%;rotate:4deg}
+.tag{position:absolute;z-index:4;background:var(--o);color:var(--ink);padding:8px 12px;font:700 12px/1 var(--m);letter-spacing:.08em;text-transform:uppercase;rotate:-4deg}
+.t1{left:40%;top:6%}.t2{right:8%;top:40%;rotate:5deg;background:var(--ink);color:var(--bg)}
+.hero-b{position:relative;z-index:5;display:flex;justify-content:flex-start;column-gap:clamp(24px,5vw,80px);align-items:flex-end;gap:20px;flex-wrap:wrap;padding:clamp(24px,5vh,56px) 0 28px}
+.hero-b p{max-width:30ch;font:500 clamp(17px,1.5vw,21px)/1.35 var(--t)}
+.livebox{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.live{font:700 12px/1.2 var(--m);letter-spacing:.08em;text-transform:uppercase;display:inline-flex;gap:8px;align-items:center}
+.live:before{content:"";width:9px;height:9px;background:var(--o);border-radius:50%;animation:bl 1.2s steps(2) infinite}
+@keyframes bl{50%{opacity:.2}}
+@media (max-width:760px){
+ .hero{min-height:0;padding-top:12px}.hb{margin-top:2vh}
+ .s1{left:auto;right:4%;top:150px;width:46vw}.s2{left:5%;top:190px;width:34vw}.s3{display:none}.t1{left:6%;top:118px}.t2{display:none}
+ .hero-b{padding-top:62vw}
+}
+/* Шкала фейду */
+.fade{background:var(--ink);color:var(--bg);padding:clamp(70px,12vh,140px) var(--g)}
+.fade-g{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,80px);align-items:center;max-width:1400px;margin:0 auto}
+.fade h2,.sec h2{font:400 clamp(44px,7.4vw,120px)/.86 var(--d);letter-spacing:-.035em;text-transform:uppercase}
+.fade h2 em{font-style:normal;color:var(--o)}.sec h2 em{font-style:normal;background:linear-gradient(transparent 58%,var(--o) 58%,var(--o) 92%,transparent 92%)}
+.fade .lead{color:#B9B5AC;margin:20px 0 28px;max-width:40ch}
+.ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:#222}
+.ph img{filter:grayscale(1) contrast(1.15)}
+.ph .zone{position:absolute;left:0;right:0;top:var(--y,60%);bottom:0;background:linear-gradient(180deg,rgba(198,241,53,0),rgba(198,241,53,.4));border-top:2px solid var(--o);transition:top .45s cubic-bezier(.2,.8,.2,1)}
+.ph .zone b{position:absolute;right:12px;top:-30px;font:700 12px/1 var(--m);letter-spacing:.08em;background:var(--o);color:var(--ink);padding:6px 8px;text-transform:uppercase}
+.lvl{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:22px}
+.lvl button{min-height:64px;border:1px solid #ffffff2a;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;transition:background .2s,color .2s}
+.lvl button b{font:400 20px/1 var(--d)}.lvl button small{font:700 10px/1 var(--m);letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+.lvl button[aria-pressed="true"]{background:var(--o);color:var(--ink);border-color:var(--o)}
+.pick{border-top:1px solid #ffffff2a;padding-top:20px;display:grid;gap:14px}
+.pick h3{font:400 clamp(30px,3.4vw,46px)/1 var(--d);text-transform:uppercase}
+.pick p{color:#B9B5AC;max-width:44ch}
+.pick .row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.pick .row .btn{background:var(--o);color:var(--ink)}.pick .row .btn:hover{background:var(--bg)}
+.pick .pr{font:400 28px/1 var(--d)}
+@media (max-width:860px){.fade-g{grid-template-columns:1fr}.ph{aspect-ratio:1}}
+/* Прайс-наліпки */
+.sec{padding:clamp(70px,12vh,140px) var(--g);max-width:1500px;margin:0 auto}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.card{background:#fff;padding:20px 18px 18px;display:flex;flex-direction:column;justify-content:space-between;min-height:300px;text-align:left;border:2px solid var(--ink);transition:transform .35s cubic-bezier(.2,.8,.2,1),background .2s}
+.card:nth-child(odd){rotate:-1.6deg}.card:nth-child(even){rotate:1.4deg}
+.card:hover{transform:translateY(-8px) rotate(0deg);background:var(--o)}
+.card .p{font:400 clamp(48px,5vw,76px)/.9 var(--d);letter-spacing:-.04em}
+.card .p small{font:700 12px/1 var(--m);margin-left:4px}
+.card h3{font:700 19px/1.15 var(--t);margin:16px 0 6px}
+.card p{font-size:14px;color:var(--g2)}.card:hover p{color:var(--ink)}
+.card .go{margin-top:18px;font:700 11px/1 var(--m);letter-spacing:.1em;text-transform:uppercase;display:flex;justify-content:space-between}
+@media (max-width:1100px){.cards{grid-template-columns:repeat(2,1fr)}.card{min-height:230px}}
+@media (max-width:420px){.cards{grid-template-columns:1fr}.card:nth-child(n){rotate:0deg}}
+/* Команда */
+.crew{display:flex;overscroll-behavior-x:contain;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--g) 10px;scrollbar-width:none}
+.crew::-webkit-scrollbar{display:none}
+.mate{flex:none;width:clamp(260px,30vw,420px);scroll-snap-align:start;background:var(--ink);color:var(--bg)}
+.mate figure{aspect-ratio:4/5;overflow:hidden}.mate img{transition:transform .8s cubic-bezier(.2,.8,.2,1)}.mate:hover img{transform:scale(1.06)}
+.mate .in{padding:18px}
+.mate h3{font:400 34px/1 var(--d);text-transform:uppercase}
+.mate p{color:#B9B5AC;font-size:15px;margin:6px 0 14px}
+.mate .live{color:var(--bg);margin-bottom:14px}
+.mate .btn{width:100%;background:var(--o);color:var(--ink)}
+.mate.ghost{background:var(--o);color:var(--ink);display:flex;flex-direction:column;justify-content:space-between;padding:22px}
+.mate.ghost h3{font-size:clamp(34px,3.6vw,52px);line-height:.95}
+/* Стіна робіт */
+.wall{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:clamp(110px,13vw,220px);gap:10px;padding:0 var(--g)}
+.wall figure{overflow:hidden;background:#ccc}
+.w1{grid-column:span 3;grid-row:span 2}.w2{grid-column:span 3}.w3{grid-column:span 2;grid-row:span 2}.w4{grid-column:span 1}.w5{grid-column:span 2}.w6{grid-column:span 2}
+@media (max-width:760px){.wall{grid-template-columns:repeat(2,1fr);grid-auto-rows:42vw}.wall figure{grid-column:span 1 !important;grid-row:span 1 !important}.wall .w1{grid-column:span 2 !important;grid-row:span 2 !important}}
+/* Фінал */
+.end{overflow:clip;background:var(--o);padding:clamp(70px,12vh,140px) var(--g) 40px;margin-top:clamp(70px,12vh,140px)}
+.end .big{mix-blend-mode:normal;font-size:clamp(90px,22vw,380px)}
+.end-g{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--g);margin-top:40px;border-top:2px solid var(--ink);padding-top:22px}
+.end-g p{margin-top:6px;font-weight:500}
+.end .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+@media (max-width:760px){.end-g{grid-template-columns:1fr}}
+footer{background:var(--o);padding:24px var(--g) 110px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;border-top:2px solid var(--ink)}
+footer a{text-decoration:underline}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:25;transform:translateY(110%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.dock.on{transform:none}.dock .btn{width:100%;min-height:62px;background:var(--o);color:var(--ink)}
+@media (min-width:761px){.dock{display:none}}
+</style>
+</head>
+<body>
+<div class="tick" aria-hidden="true"><div class="tick-i" id="tk"></div><div class="tick-i" id="tk2"></div></div>
+<header class="bar">
+  <a class="logo" href="#">Блок<span>9</span></a>
+  <nav aria-label="Розділи"><a href="#fade">Шкала фейду</a><a href="#price">Ціни</a><a href="#crew">Команда</a><a href="#end">Адреса</a></nav>
+  <button class="btn btn-o" style="min-height:42px;padding:0 16px;font-size:12px" data-book="" data-title="Запис у «Блок 9»">Запис</button>
+</header>
+<main>
+<section class="hero">
+  <h1 class="big hb" aria-label="Блок 9">Блок<span class="nine">9</span></h1>
+  <figure class="stk s1" data-depth="-90"><img src="https://images.unsplash.com/photo-1593702275687-f8b402bf1fb5?auto=format&fit=crop&w=700&q=72" alt="Фейд від барбера Блоку 9, вигляд ззаду" fetchpriority="high"></figure>
+  <figure class="stk s2" data-depth="-40"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=600&q=70" alt="Контур бритвою біля скроні"></figure>
+  <figure class="stk s3" data-depth="-140"><img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=600&q=70" alt="Текстурна стрижка в роботі"></figure>
+  <span class="tag t1">Фейд за 45 хв</span><span class="tag t2">Без черги</span>
+  <div class="hero-b">
+    <p>Барбершоп на районі. Фейди, кропи, тейпери. Записуєтесь за хвилину, сідаєте рівно о своїй годині.</p>
+    <div class="livebox"><span class="live" data-free="b_cut" data-pre="Вільно ">Запис на найближчі дні</span><button class="btn" data-book="b_cut" data-name="Чоловіча стрижка">Хочу фейд →</button></div>
+  </div>
+</section>
+
+<section class="fade" id="fade" aria-label="Шкала фейду">
+  <div class="fade-g">
+    <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1593702275687-f8b402bf1fb5?auto=format&fit=crop&w=1000&q=72" alt="Потилиця з фейдом, на фото позначено висоту переходу"><div class="zone" id="zone"><b id="zl">Mid</b></div></div>
+    <div>
+      <span class="m" style="color:var(--o)">Шкала фейду</span>
+      <h2 style="margin-top:12px">Покажіть,<br>де <em>почати</em></h2>
+      <p class="lead">Не треба пояснювати словами. Оберіть висоту переходу, і&nbsp;майстер побачить це в записі ще до вашого приходу.</p>
+      <div class="lvl" role="group" aria-label="Висота фейду" id="lvl"></div>
+      <div class="pick" aria-live="polite"><h3 id="pn">Mid fade</h3><p id="pd"></p><div class="row"><button class="btn" id="pb" data-book="b_cut" data-name="Чоловіча стрижка">Записатися з цим →</button><span class="pr">450 <span class="m">грн · 45 хв</span></span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="price" aria-label="Ціни">
+  <div class="sec-h"><h2>Ціни <em>без</em> зірочок</h2><span class="m">Миття і укладання входять</span></div>
+  <div class="cards" id="cards"></div>
+</section>
+
+<section aria-label="Команда" id="crew">
+  <div class="sec" style="padding-bottom:30px"><div class="sec-h" style="margin:0"><h2>Хто <em>стриже</em></h2><span class="m">Тягніть убік →</span></div></div>
+  <div class="crew" id="crewst">
+    <article class="mate"><figure><img loading="lazy" src="https://images.unsplash.com/photo-1567894340315-735d7c361db0?auto=format&fit=crop&w=800&q=70" alt="Андрій за роботою"></figure><div class="in"><h3>Андрій</h3><p>Фейди і&nbsp;контури. Скін-фейд без сходинок.</p><span class="live" data-free="b_cut" data-m="b_andr" data-pre="Вільний ">Запис на найближчі дні</span><button class="btn" data-book="b_cut" data-m="b_andr" data-title="Запис до Андрія">До Андрія</button></div></article>
+    <article class="mate"><figure><img loading="lazy" src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=800&q=70" alt="Максим укладає волосся феном"></figure><div class="in"><h3>Максим</h3><p>Кропи і&nbsp;текстура. Дитячі стрижки без сліз.</p><span class="live" data-free="b_cut" data-m="b_max" data-pre="Вільний ">Запис на найближчі дні</span><button class="btn" data-book="b_cut" data-m="b_max" data-title="Запис до Максима">До Максима</button></div></article>
+    <article class="mate ghost"><span class="m">Шукаємо в команду</span><h3>Стрижеш чисто? Пиши.</h3><a class="btn" style="background:var(--ink);color:var(--bg)" href="https://t.me/zapysua_demo_bot?start=barber" target="_blank" rel="noopener">Написати</a></article>
+  </div>
+</section>
+
+<section class="sec" aria-label="Роботи">
+  <div class="sec-h"><h2>Свіже <em>з крісла</em></h2><span class="m">Фото: Unsplash</span></div>
+</section>
+<div class="wall" id="wall"></div>
+
+<section class="end" id="end" aria-label="Запис і адреса">
+  <h2 class="big">Сідай.</h2>
+  <div class="row"><span class="live" data-free="b_cut" data-pre="Найближче вікно ">Онлайн-запис 24/7</span></div>
+  <div class="row"><button class="btn" data-book="" data-title="Запис у «Блок 9»">Обрати час →</button><a class="btn" style="background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)" href="https://t.me/zapysua_demo_bot?start=barber" target="_blank" rel="noopener">Бот у&nbsp;Telegram</a></div>
+  <div class="end-g">
+    <div><span class="m">Де</span><p>Дніпро, вул. Робоча, 9. Двері з&nbsp;помаранчевою смугою.</p></div>
+    <div><span class="m">Коли</span><p>Щодня 10:00–21:00</p></div>
+    <div><span class="m">Як дійти</span><p><a style="text-decoration:underline" href="https://www.google.com/maps/search/?api=1&query=%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%2C%20%D0%A0%D0%BE%D0%B1%D0%BE%D1%87%D0%B0%209" target="_blank" rel="noopener">Маршрут у&nbsp;Google Maps</a></p></div>
+  </div>
+</section>
+</main>
+<footer><span>© Блок 9. Демо-бізнес: назва, адреса і&nbsp;фото для прикладу.</span><span>Сайт і&nbsp;онлайн-запис: <a href="../../../?s=barber" translate="no">Avenue</a></span></footer>
+<div class="dock" id="dock"><button class="btn" data-book="" data-title="Запис у «Блок 9»">Записатися →</button></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script src="../fx.js"></script>
+<script src="../../../assets/analytics.js" defer></script>
+<script src="../../demo.js"></script>
+<script>
+var U = function (id, w) { return "https://images.unsplash.com/photo-" + id + "?auto=format&fit=crop&w=" + w + "&q=70"; };
+var TK = '<span>Фейд</span><span>Кроп</span><span>Тейпер</span><span>Баз</span><span>Борода</span><span><b id="tkl">Вільно сьогодні</b></span>';
+document.getElementById("tk").innerHTML = TK + TK; document.getElementById("tk2").innerHTML = (TK + TK).replace('id="tkl"', "");
+
+// Шкала: висота фейду, як її бачить майстер. y — де на фото починається перехід.
+var LV = [
+  ["0", "Скін", "Skin fade", 78, "Від нуля під шкіру, перехід короткий і різкий. Тримається 2–3 тижні."],
+  ["L", "Низький", "Low fade", 70, "Перехід над вухами. Найспокійніший варіант для офісу."],
+  ["M", "Середній", "Mid fade", 58, "Перехід на рівні скронь. Те, що просять найчастіше."],
+  ["H", "Високий", "High fade", 44, "Перехід майже до тім'я. Різкий контраст з&nbsp;верхом."],
+  ["T", "Тейпер", "Taper", 84, "Коротко тільки на баках і&nbsp;потилиці. Ріст відростає непомітно."]
+];
+var lvl = document.getElementById("lvl"), zone = document.getElementById("zone");
+lvl.innerHTML = LV.map(function (l, i) { return '<button type="button" aria-pressed="' + (i === 2) + '" data-i="' + i + '"><b>' + l[0] + '</b><small>' + l[1] + '</small></button>'; }).join("");
+function setL(i) {
+  var l = LV[i];
+  [].forEach.call(lvl.children, function (b, k) { b.setAttribute("aria-pressed", k === i); });
+  zone.style.setProperty("--y", l[3] + "%"); document.getElementById("zl").textContent = l[2];
+  document.getElementById("pn").textContent = l[2]; document.getElementById("pd").innerHTML = l[4];
+  document.getElementById("pb").dataset.title = "Стрижка · " + l[2];
+}
+lvl.addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) setL(+b.dataset.i); });
+setL(2);
+
+var CARDS = [["b_cut", "Чоловіча стрижка", "Будь-який фейд, кроп, класика.", 450, 45], ["b_combo", "Стрижка + борода", "Найвигідніше, якщо носите бороду.", 700, 75], ["b_beard", "Борода", "Форма, контур бритвою, гарячий рушник.", 300, 30], ["b_kids", "Дитяча", "До 12 років. Без сліз, з мультиками.", 350, 30], ["b_dad", "Батько і син", "Два крісла поруч, одна година.", 800, 90]];
+document.getElementById("cards").innerHTML = CARDS.map(function (c) { return '<button class="card" data-book="' + c[0] + '" data-name="' + AV.esc(c[1]) + '"><span class="p">' + c[3] + '<small>грн</small></span><span><h3>' + c[1] + '</h3><p>' + c[2] + '</p><span class="go"><span>' + c[4] + ' хв</span><span>Записатися →</span></span></span></button>'; }).join("");
+
+var WALL = ["1622286342621-4bd786c2447c", "1657105052497-f996284ffff8", "1493256338651-d82f7acb2b38", "1599351431613-18ef1fdd27e1", "1629189784191-9afdcbcb0398", "1647140655214-e4a2d914971f"];
+document.getElementById("wall").innerHTML = WALL.map(function (p, i) { return '<figure class="w' + (i + 1) + '"><img loading="lazy" src="' + U(p, i ? 700 : 1200) + '" alt=""></figure>'; }).join("");
+
+AV.init({ v: "barber", name: "Блок 9", root: "../../../", bn: 1, ds: "blok", acc: "0F1010", font: "Onest" });
+// Найближче вікно і в бігучу стрічку.
+AV.nextFree("b_cut").then(function (x) { if (x) document.getElementById("tkl").textContent = "Вільно " + x.text; });
+AV.drag(document.getElementById("crewst"));
+var dock = document.getElementById("dock");
+addEventListener("scroll", function () { dock.classList.toggle("on", scrollY > innerHeight * .7); }, { passive: true });
+
+if (FX.ok) {
+  FX.fonts(function () {
+    var s = new SplitText(".hero .big", { type: "chars", mask: "chars" });
+    gsap.from(s.chars, { yPercent: 100, duration: 1, ease: "expo.out", stagger: .06, delay: .1 });
+    gsap.from(".stk", { scale: 0, rotate: 0, duration: 1, ease: "back.out(1.6)", stagger: .12, delay: .5 });
+    gsap.from(".tag", { scale: 0, duration: .6, ease: "back.out(2)", stagger: .1, delay: 1 });
+    gsap.utils.toArray(".sec h2, .fade h2").forEach(function (h) { var sp = new SplitText(h, { type: "lines", mask: "lines" }); gsap.from(sp.lines, { yPercent: 105, duration: 1, ease: "expo.out", stagger: .08, scrollTrigger: { trigger: h, start: "top 85%" } }); });
+    var e = new SplitText(".end .big", { type: "chars", mask: "chars" });
+    gsap.from(e.chars, { yPercent: 100, rotate: 8, duration: 1, ease: "expo.out", stagger: .05, scrollTrigger: { trigger: ".end", start: "top 70%" } });
+  });
+  // Наліпки на першому екрані розлітаються з різною швидкістю.
+  gsap.utils.toArray(".stk").forEach(function (el) { gsap.to(el, { y: +el.dataset.depth * 2, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } }); });
+  // Великі літери нахиляються від швидкості прокрутки.
+  var sk = gsap.quickTo(".big", "skewX", { duration: .4, ease: "power3" });
+  ScrollTrigger.create({ onUpdate: function (st) { sk(gsap.utils.clamp(-10, 10, st.getVelocity() / -250)); } });
+  // Наліпки можна посунути мишею або пальцем.
+  gsap.utils.toArray(".stk").forEach(function (el) {
+    var sx, sy, ox, oy;
+    el.addEventListener("pointerdown", function (e) { sx = e.clientX; sy = e.clientY; ox = gsap.getProperty(el, "x"); oy = gsap.getProperty(el, "y"); el.setPointerCapture(e.pointerId); gsap.to(el, { scale: 1.06, rotate: 0, duration: .3 }); });
+    el.addEventListener("pointermove", function (e) { if (!el.hasPointerCapture(e.pointerId)) return; gsap.set(el, { x: ox + e.clientX - sx, y: oy + e.clientY - sy }); });
+    el.addEventListener("pointerup", function () { gsap.to(el, { scale: 1, duration: .5, ease: "back.out(2)" }); });
+  });
+  gsap.from(".card", { y: 80, opacity: 0, rotate: 0, duration: .9, ease: "expo.out", stagger: .07, scrollTrigger: { trigger: "#cards", start: "top 85%" } });
+  gsap.utils.toArray(".wall img").forEach(function (im) { gsap.fromTo(im, { scale: 1.35 }, { scale: 1, ease: "none", scrollTrigger: { trigger: im, start: "top bottom", end: "bottom 60%", scrub: true } }); });
+  gsap.from(".ph", { clipPath: "inset(0 0 100% 0)", duration: 1.2, ease: "expo.inOut", scrollTrigger: { trigger: ".ph", start: "top 75%" } });
+}
+</script>
+</body>
+</html>

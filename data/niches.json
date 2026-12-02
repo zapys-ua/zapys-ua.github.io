@@ -1,0 +1,60 @@
+{
+  "_about": "Вітрина «ніша → концепції» на головній. Нова ніша або концепція = рядок тут, верстку головної не чіпаємо. img: знімок 390×844 у assets/phone/. ds: мітка дизайну, з якою демо веде на заявку (1.28). soon: скільки концепцій ніші ще готуємо.",
+  "niches": [
+    {
+      "id": "barber", "name": "Барбершоп", "all": "demo/barbershop/",
+      "concepts": [
+        { "name": "Ритуал", "url": "demo/barber/", "img": "assets/phone/barber-ritual.jpg", "ds": "ritual", "who": "Будь-який барбершоп", "hook": "Візит 45 хвилин по кроках, прайс як меню" },
+        { "name": "Сталь і Пара", "url": "demo/barbershop/stal/", "img": "assets/phone/barber-stal.jpg", "ds": "stal", "who": "Преміум, гоління бритвою", "hook": "Королівське гоління крок за кроком" },
+        { "name": "Блок 9", "url": "demo/barbershop/blok/", "img": "assets/phone/barber-blok.jpg", "ds": "blok", "who": "Барбершоп на районі", "hook": "Шкала фейду прямо на фото" },
+        { "name": "Пробор", "url": "demo/barbershop/probor/", "img": "assets/phone/barber-probor.jpg", "ds": "probor", "who": "Мережа або великий зал", "hook": "Табло вільних крісел, як на вокзалі" },
+        { "name": "Крій", "url": "demo/barbershop/kriy/", "img": "assets/phone/barber-kriy.jpg", "ds": "kriy", "who": "Модний барбершоп", "hook": "Лукбук і підбір стрижки під обличчя" },
+        { "name": "Свої", "url": "demo/barbershop/svoi/", "img": "assets/phone/barber-svoi.jpg", "ds": "svoi", "who": "Сімейний барбершоп", "hook": "Сайт як переписка з цінами в чаті" },
+        { "name": "Цирульня", "url": "demo/barbershop/cyrulnia/", "img": "assets/phone/barber-cyrulnia.jpg", "ds": "cyrulnia", "who": "Класичний барбершоп", "hook": "Ціна й вільний час майстра до крісла" }
+      ],
+      "soon": 0
+    },
+    {
+      "id": "sto", "name": "СТО", "all": "",
+      "concepts": [
+        { "name": "Табло", "url": "demo/sto/", "img": "assets/phone/sto.jpg", "ds": "", "who": "Шиномонтаж і ходова", "hook": "Табло боксів і правило +7 °C" }
+      ],
+      "soon": 6
+    },
+    {
+      "id": "nails", "name": "Манікюр", "all": "",
+      "concepts": [
+        { "name": "Палітра", "url": "demo/nails/", "img": "assets/phone/nails.jpg", "ds": "", "who": "Нейл-студія", "hook": "Примірка відтінку до запису" }
+      ],
+      "soon": 4
+    },
+    {
+      "id": "lash", "name": "Вії та брови", "all": "",
+      "concepts": [
+        { "name": "Примірка", "url": "demo/lash/", "img": "assets/phone/lash.jpg", "ds": "", "who": "Lash- і brow-майстер", "hook": "Ефект вій до запису" }
+      ],
+      "soon": 4
+    },
+    {
+      "id": "groom", "name": "Грумінг", "all": "",
+      "concepts": [
+        { "name": "Картка улюбленця", "url": "demo/groom/", "img": "assets/phone/groom.jpg", "ds": "", "who": "Грумінг-салон", "hook": "Порода й вага одразу в записі" }
+      ],
+      "soon": 4
+    },
+    {
+      "id": "massage", "name": "Масаж", "all": "",
+      "concepts": [
+        { "name": "Дихання", "url": "demo/massage/", "img": "assets/phone/massage.jpg", "ds": "", "who": "Масажний кабінет", "hook": "Спокійний ритм і курс сеансів" }
+      ],
+      "soon": 4
+    },
+    {
+      "id": "dental", "name": "Стоматологія", "all": "",
+      "concepts": [
+        { "name": "Прозорий кошторис", "url": "demo/dental/", "img": "assets/phone/dental.jpg", "ds": "", "who": "Приватна клініка", "hook": "Ціна лікування до візиту" }
+      ],
+      "soon": 4
+    }
+  ]
+}

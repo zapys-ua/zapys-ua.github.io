@@ -10,13 +10,14 @@ import re
 import sys
 
 SHORT = re.compile(r"(?<![\w'’-])(в|у|з|із|зі|до|за|на|по|від|о|об|і|й|та|а|не|що|як|для|без|під|над|при|це) (?=\S)", re.I)
+THOUS = re.compile(r"(?<![\d.,])(\d{1,3}) (?=\d{3}(?!\d))")  # «2 150» не рветься між розрядами
 UNIT = re.compile(r"(\d) (грн|хв|год|хвилин|хвилини|години|годин|днів|день|дні|тижні|тижнів|м²|км|%)(?![\w])")
 SKIP = re.compile(r"(<script\b.*?</script>|<style\b.*?</style>|<!--.*?-->|<[^>]+>)", re.S | re.I)
 
 
 def fix_text(t):
     t2 = SHORT.sub(lambda m: m.group(1) + "&nbsp;", t)
-    return UNIT.sub(r"\1&nbsp;\2", t2)
+    return UNIT.sub(r"\1&nbsp;\2", THOUS.sub(r"\1&nbsp;", t2))
 
 
 def fix(html):
@@ -43,6 +44,7 @@ def main():
 
 assert fix("<p>до запису <b>в салоні</b> 450 грн</p><script>a = 'до б'</script>") == \
     "<p>до&nbsp;запису <b>в&nbsp;салоні</b> 450&nbsp;грн</p><script>a = 'до б'</script>"
+assert fix("<p>по 2 150 грн, 12 900</p>") == "<p>по&nbsp;2&nbsp;150&nbsp;грн, 12&nbsp;900</p>"
 assert fix('<a title="до б">і не в клітці</a>') == '<a title="до б">і&nbsp;не&nbsp;в&nbsp;клітці</a>'
 
 if __name__ == "__main__":
